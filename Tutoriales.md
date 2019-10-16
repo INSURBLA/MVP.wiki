@@ -5,6 +5,11 @@
 
 
 **Firebase:**
-
+* 
+* 
+* 
 
 **Dialogflow:**
+* 
+* 
+* 
